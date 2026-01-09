@@ -1,0 +1,17 @@
+body {  /* El selector determina en donde se aplican las propiedades */
+
+    /* Estas son propiedades, que son los atributos que se quieren modificar */
+    margin: 0; 
+    font-family: Arial, sans-serif;
+    background: #f8ffc1;
+}
+
+
+/* El selector cuando empieza con punto indica que se aplica a una clase */
+/* El selector cuando empieza con # indica que se aplica a un id */
+/* Cuando el selector es un asterisco (*) se aplica a todos los elementos */
+
+/* La propiedad margin indica el margen alrededor del elemento */
+/* La propiedad font-family indica la tipografía del texto */
+/* La propiedad background indica el color de fondo del elemento */
+
